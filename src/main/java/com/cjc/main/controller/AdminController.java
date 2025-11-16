@@ -19,6 +19,7 @@ public class AdminController {
 	
 	@RequestMapping("/")
 	public String preLogin() {
+		System.out.println("Sneha");
 		return "login";
 	}
 	
@@ -32,7 +33,7 @@ public class AdminController {
 			return "adminscreen";
 		}
 		else{
-			m.addAttribute("login_fail","Enter valid login details");
+			m.addAttribute("login_fail","Enter valid login details you enter wrong details");
 			return "login";
 		}
 		
